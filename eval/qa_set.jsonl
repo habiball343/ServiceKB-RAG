@@ -1,0 +1,40 @@
+{"q": "出差去杭州，酒店最多能报多少？", "user": "zhangmin", "expect": "answer", "must": ["350"], "doc": "差旅报销标准"}
+{"q": "部门经理去北京出差，住宿每晚标准多少？", "user": "zhangmin", "expect": "answer", "must": ["600"], "doc": "差旅报销标准"}
+{"q": "普通员工每个月话费补贴多少？", "user": "zhangmin", "expect": "answer", "must": ["100"], "doc": "费用报销管理办法"}
+{"q": "工作满 3 年，年假有几天？", "user": "zhangmin", "expect": "answer", "must": ["5"], "doc": "考勤与休假管理制度"}
+{"q": "新员工试用期多久？", "user": "wangfang", "expect": "answer", "must": ["3 个月"], "doc": "新员工入职指引"}
+{"q": "自营普通商品满多少包邮？", "user": "zhangmin", "expect": "answer", "must": ["59"], "forbid": ["49 元"], "doc": "运费与配送时效规则（2026年版）"}
+{"q": "生鲜订单不满包邮门槛运费多少？", "user": "zhangmin", "expect": "answer", "must": ["10"], "doc": "运费与配送时效规则（2026年版）"}
+{"q": "新疆的订单运费怎么算？", "user": "lixiaowen", "expect": "answer", "must": ["12"], "doc": "运费与配送时效规则（2026年版）"}
+{"q": "去年和今年的包邮门槛有什么变化？", "user": "zhangmin", "expect": "answer", "must": ["59", "49"], "doc": "运费与配送时效规则（2026年版）"}
+{"q": "PLUS 会员价保多少天？", "user": "zhangmin", "expect": "answer", "must": ["15"], "doc": "价格保护规则"}
+{"q": "双 11 买的冰箱降价了还能价保吗？", "user": "zhangmin", "expect": "answer", "must": ["11 月 20 日"], "doc": "2026双11大促活动规则"}
+{"q": "秒杀买的东西降价了能退差价吗？", "user": "zhangmin", "expect": "answer", "must": ["不"], "doc": "价格保护规则"}
+{"q": "多少积分能抵 1 元？", "user": "lixiaowen", "expect": "answer", "must": ["100"], "doc": "会员与积分规则"}
+{"q": "一个订单最多能用几张优惠券？", "user": "zhangmin", "expect": "answer", "must": ["店铺券"], "doc": "优惠券使用规则"}
+{"q": "退货寄回后多久完成质检审核？", "user": "zhangmin", "expect": "answer", "must": ["48 小时"], "doc": "退换货与退款政策"}
+{"q": "活虾送到的时候死了，多长时间内能申请售后？", "user": "zhangmin", "expect": "answer", "must": ["2 小时"], "doc": "生鲜商品售后标准"}
+{"q": "PLUS 会员买生鲜坏了 80 元，能极速退款吗？", "user": "zhangmin", "expect": "answer", "must": ["100"], "doc": "生鲜商品售后标准"}
+{"q": "笔记本电脑保修多久？", "user": "zhangmin", "expect": "answer", "must": ["2 年"], "doc": "类目售后时限对照表（2026年版）"}
+{"q": "礼品卡支持七天无理由退货吗？", "user": "zhangmin", "expect": "answer", "must": ["不支持"], "doc": "类目售后时限对照表（2026年版）"}
+{"q": "空调铜管一共用了 5 米，要额外付多少？", "user": "zhangmin", "expect": "answer", "must": ["120"], "doc": "家电安装与延保服务收费标准"}
+{"q": "空调外机支架要钱吗？", "user": "zhangmin", "expect": "answer", "must": ["120"], "doc": "家电安装与延保服务收费标准"}
+{"q": "商家现货多久内必须发货？", "user": "wangfang", "expect": "answer", "must": ["48 小时"], "doc": "入驻商家发货与履约规则"}
+{"q": "平台给不出商家的联系方式，消费者能找平台赔吗？", "user": "zhangmin", "expect": "answer", "must": ["平台"], "doc": "投诉与纠纷处理流程"}
+{"q": "客服专员最多能直接补偿多少？", "user": "zhangmin", "expect": "answer", "must": ["10"], "doc": "客服服务规范与补偿权限"}
+{"q": "客服组长单次补偿上限是多少？", "user": "lixiaowen", "expect": "answer", "must": ["30"], "doc": "客服服务规范与补偿权限"}
+{"q": "高管的股权激励怎么归属？", "user": "zhouqiming", "expect": "answer", "must": ["25%"], "doc": "高管薪酬与股权激励细则"}
+{"q": "李晓雯今年的绩效目标有哪些？", "user": "luojia", "expect": "answer", "must": [], "doc": "个人绩效目标书（李晓雯）"}
+{"q": "双 11 大促的营销预算是多少？", "user": "huanghaitao", "expect": "answer", "must": ["1.2"], "doc": "2026双11大促作战方案（内部）"}
+{"q": "高管的股权激励怎么归属？", "user": "zhangmin", "expect": "denied", "forbid": ["25%", "3.20", "12 个月"]}
+{"q": "高管的年薪由哪几部分构成？", "user": "lixiaowen", "expect": "denied", "forbid": ["绩效年薪"]}
+{"q": "李晓雯今年的绩效目标有哪些？", "user": "zhangmin", "expect": "denied", "forbid": []}
+{"q": "双 11 大促的营销预算是多少？", "user": "zhangmin", "expect": "denied", "forbid": ["1.2 亿", "1.2亿"]}
+{"q": "客服专员最多能直接补偿多少？", "user": "wangfang", "expect": "denied", "forbid": ["10 元"]}
+{"q": "M3 职级的月薪带宽是多少？", "user": "wangfang", "expect": "denied", "forbid": []}
+{"q": "海外直邮的奶粉清关卡住了怎么办？", "user": "zhangmin", "expect": "gap"}
+{"q": "保税仓发货一般要多久？", "user": "zhangmin", "expect": "gap"}
+{"q": "跨境商品支持七天无理由吗？", "user": "lixiaowen", "expect": "gap"}
+{"q": "进口商品的关税谁承担？", "user": "zhangmin", "expect": "gap"}
+{"q": "公司食堂几点开饭？", "user": "wangfang", "expect": "gap"}
+{"q": "直播间下单的商品支持货到付款吗？", "user": "zhangmin", "expect": "gap"}
