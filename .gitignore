@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 本地配置与运行时数据（知识库、向量缓存、上传文件）
+.env
+data/
+web/vendor/
+.fastembed_cache/
+*.log
