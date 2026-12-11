@@ -1,0 +1,28 @@
+services:
+  servicekb:
+    build: .
+    image: servicekb-rag:latest
+    container_name: servicekb-rag
+    restart: unless-stopped
+    ports:
+      - "8002:8002"
+    # .env 不存在也能启动（离线模式）；填了 LLM_API_KEY 就是在线模式
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      KB_DATA_DIR: /app/data
+      FASTEMBED_CACHE_PATH: /app/models
+    volumes:
+      - kb-data:/app/data       # SQLite 知识库、上传文件、问答日志
+      - kb-models:/app/models   # 向量模型缓存，重建容器不用重新下载
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8002/')"]
+      interval: 30s
+      timeout: 10s
+      start_period: 180s
+      retries: 3
+
+volumes:
+  kb-data:
+  kb-models:

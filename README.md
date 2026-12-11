@@ -168,6 +168,16 @@ Windows 可以直接双击 `run.bat`。国内下载向量模型慢时，`.env` �
 python scripts/demo_traffic.py
 ```
 
+### 用 Docker 部署
+
+```bash
+cp .env.example .env      # 填 LLM_API_KEY，并把 KB_SECRET 改成随机字符串；不建 .env 则为离线模式
+docker compose up -d --build
+docker compose logs -f    # 首次启动会下载向量模型（约 100 MB）并导入 39 篇语料，看到“地址：”即就绪
+```
+
+浏览器打开 http://localhost:8002 。知识库、上传文件和问答日志存在 `kb-data` 卷里，向量模型缓存在 `kb-models` 卷里，`docker compose down` 不会丢数据（`down -v` 会清空）。改了代码或 `.env` 后再执行一次 `docker compose up -d --build`。
+
 ### 演示账号（密码均为 123456）
 
 | 账号 | 姓名 | 部门 / 角色 | 演示用途 |
